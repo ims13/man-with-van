@@ -14,23 +14,61 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🧱 Core Framework
+    Next.js 16.2.6	App Router, Server & Client Components, Turbopack dev bundler
+    React 19	UI library
+    TypeScript	Type safety throughout
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎨 Styling
+    Tailwind CSS v4	Utility-first CSS — configured via @import "tailwindcss" in globals.css (no config file needed)
+    PostCSS	CSS processing pipeline
+    CSS Custom Properties	Design tokens for colors, fonts, gradients
+    Google Fonts	Plus Jakarta Sans (headings) + Inter (body) via next/font
+    
+## ✨ Animation
+    Framer Motion	Page entrances, scroll reveals, hover effects, carousels, count-up stats, FAQ accordion
+    GSAP	Floating van idle animation in the Hero section
+    
+## 🖼️ Icons
+    Lucide React	All UI icons (Phone, Mail, Truck, etc.)
+    Inline SVG	Custom brand icons — Facebook, Instagram, Twitter/X (not in lucide)
+    
+## 🗂️ Project Structure
+    App Router	/src/app/ — file-based routing
+    Component architecture	/src/components/ — split into home/, layout/, ui/
+    Client/Server split	Pages are Server Components; interactive sections use "use client"
+    
+## 🛠️ Tooling
+    Node.js 22	Runtime (pinned via .nvmrc)
+    npm	Package manager
+    ESLint	Linting (eslint.config.mjs)
+    nvm	Node version management
+    
+## 📦 Notable Packages
+next 16.2.6
+react 19
+typescript
+tailwindcss v4
+framer-motion
+gsap
+lucide-react
 
-## Learn More
+## Make sure you're on Node 22
+nvm use 22
 
-To learn more about Next.js, take a look at the following resources:
+# Install dependencies
+npm install
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Start Dev Server
+nvm use 22 && npm run dev
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# Other Available Commands
+# Production build
+npm run build
 
-## Deploy on Vercel
+# Start production server (after build)
+npm run start
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Lint the codebase
+npm run lint
