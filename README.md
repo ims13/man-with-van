@@ -72,3 +72,9 @@ npm run start
 
 # Lint the codebase
 npm run lint
+
+
+NEXT_PUBLIC_GOOGLE_MAPS_API_KEY	Embed a real map on the Contact/Areas pages
+RESEND_API_KEY or SENDGRID_API_KEY	Actually send the contact form emails
+NEXT_PUBLIC_GA_ID	Google Analytics
+NEXT_PUBLIC_PHONE	Centralise the business phone number

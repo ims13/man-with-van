@@ -1,7 +1,19 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)"
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
+      "Bash(git -C /Users/idriss/ThinkBig/explyn init)",
+      "Bash(git -C /Users/idriss/ThinkBig/explyn status)",
+      "Bash(git -C /Users/idriss/ThinkBig/explyn log --oneline -5)",
+      "Bash(git -C /Users/idriss/ThinkBig/explyn add .gitignore .env.local.example CLAUDE.md package.json pnpm-workspace.yaml turbo.json tsconfig.base.json apps/mobile/.gitkeep apps/web/.gitkeep packages/ui/.gitkeep packages/db/.gitkeep supabase/functions/process-receipt/.gitkeep supabase/migrations/.gitkeep supabase/seed/.gitkeep)",
+      "Bash(git -C /Users/idriss/ThinkBig/explyn commit -m ' *)",
+      "Bash(git -C /Users/idriss/ThinkBig/explyn log --oneline)",
+      "Bash(rm -f /Users/idriss/ThinkBig/explyn/apps/mobile/.gitkeep)",
+      "Bash(pnpm dlx *)",
+      "Bash(PATH=/Users/idriss/.nvm/versions/node/v20.19.5/bin:__TRACKED_VAR__ pnpm typecheck)",
+      "Bash(git -C /Users/idriss/ThinkBig/explyn status --short)",
+      "Bash(git -C /Users/idriss/ThinkBig/explyn add CLAUDE.md package.json apps/mobile/.gitkeep .nvmrc pnpm-lock.yaml apps/mobile/.gitignore apps/mobile/app.json apps/mobile/babel.config.js apps/mobile/global.css apps/mobile/metro.config.js apps/mobile/nativewind-env.d.ts apps/mobile/package.json apps/mobile/tailwind.config.js apps/mobile/tsconfig.json apps/mobile/app apps/mobile/assets apps/mobile/constants)",
+      "Bash(git add *)"
     ]
   }
 }
